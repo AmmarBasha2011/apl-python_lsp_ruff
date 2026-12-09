@@ -1,20 +1,20 @@
 {
-  "name": "python_lsp_ruff",
-  "package": "python-lsp-ruff",
-  "version": "1.0.0",
-  "title": "مكتبة python_lsp_ruff — مكتبة pylsp_ruff للغة APL للغة APL",
-  "description": "مكتبة pylsp_ruff للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_ruff.",
-  "entry": "python_lsp_ruff_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-lsp-ruff"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_lsp_ruff"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_lsp_ruff"
+ "name": "python_lsp_ruff",
+ "package": "python-lsp-ruff",
+ "version": "1.0.0",
+ "title": "مكتبة python_lsp_ruff للغة APL",
+ "description": "مكتبة pylsp_ruff للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_ruff.",
+ "entry": "python_lsp_ruff_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-lsp-ruff"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_lsp_ruff"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_lsp_ruff"
 }
